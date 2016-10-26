@@ -25,8 +25,6 @@
              <properties>
                  <wildfly.username> your username </wildfly.username>
                  <wildfly.password> your password </wildfly.password>
-                 <wildfly.hostname> your hostname </wildfly.hostname>
-                 <wildfly.port> your port </wildfly.port>
              </properties>
          </profile>
          <profile>
