@@ -21,14 +21,24 @@
           xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
     <profiles>
          <profile>
+             <id>wildfly-context</id>
+             <properties>
+                 <wildfly.username> your username </wildfly.username>
+                 <wildfly.password> your password </wildfly.password>
+                 <wildfly.hostname> your hostname </wildfly.hostname>
+                 <wildfly.port> your port </wildfly.port>
+             </properties>
+         </profile>
+         <profile>
              <id>replace-context</id>
              <properties>
-                 <replace.url>code.inf.poa.ifrs.edu.br</replace.url>
-                 <replace.port>8080</replace.port>
+                 <replace.url> your hostname </replace.url>
+                 <replace.port> your port </replace.port>
              </properties>
          </profile>
     </profiles>
     <activeProfiles>
+        <activeProfile>wildfly-context</activeProfile>
         <activeProfile>replace-context</activeProfile>
     </activeProfiles>
 </settings>
