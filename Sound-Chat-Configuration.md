@@ -67,3 +67,7 @@ rm -Rf soundchat
 The version 0.3.1 the Sound Chat has four sound colors: (1) no color, (2) delay, (3) wahwah and, (4) moog. When an user enter in the system he/she will receive an sound color in that order (1 to 4). However, there is a command to control the sound colors to an user on the fly. 
 
 To do that, just type `SET_SOUND_COLOR_3` in the message box where 3 is the number of the sound color. The Sound Chat will not log this message on the message history, but, when the next user login the system will assign the color.
+
+# Sound Awareness Elements
+[Sound Awareness Elements](https://github.com/rodrigoprestesmachado/soundchat/wiki/Sound-Awareness-Elements)
+
